@@ -19,7 +19,7 @@ torchvision==0.28.0+cpu
 ultralytics==8.4.93
 
 # Chinese-CLIP & Qwen2-VL
-transformers==5.13.1
+transformers==5.25.0
 qwen-vl-utils==0.0.14
 
 # Image processing
